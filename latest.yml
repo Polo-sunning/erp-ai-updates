@@ -1,8 +1,8 @@
-version: 0.8.11
+version: 0.8.12
 files:
-  - url: AI数字员工 Setup 0.8.11.exe
-    sha512: 6CjWNsldv2+wbtCRWaEilpwjFdGplMQx+UAhVTy5JZqko3clIn9FYzzp5jevvj6HLar3R/Gk4/xDIb4g1WGUow==
-    size: 84591608
-path: AI数字员工 Setup 0.8.11.exe
-sha512: 6CjWNsldv2+wbtCRWaEilpwjFdGplMQx+UAhVTy5JZqko3clIn9FYzzp5jevvj6HLar3R/Gk4/xDIb4g1WGUow==
-releaseDate: '2026-12-26T04:08:13.637Z'
+  - url: AI数字员工 Setup 0.8.12.exe
+    sha512: 9yaaHll3mO/0H/X6ix2ZzfQsB9bj2ZQk65uxPhM6cyt7bGRnfYhoZBUqsoC+q+lGwkZEaUx1T8c8K1UTdFOyfw==
+    size: 84594083
+path: AI数字员工 Setup 0.8.12.exe
+sha512: 9yaaHll3mO/0H/X6ix2ZzfQsB9bj2ZQk65uxPhM6cyt7bGRnfYhoZBUqsoC+q+lGwkZEaUx1T8c8K1UTdFOyfw==
+releaseDate: '2026-12-26T04:32:41.964Z'
